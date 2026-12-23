@@ -1,0 +1,7 @@
+SHARK TRAINING 3.1 — pacote PWA
+
+Envie TODOS os arquivos desta pasta para a raiz do repositório GitHub Pages. O arquivo principal deve ficar como index.html.
+
+Depois de publicar, abra o endereço do site no Chrome do Android e use o menu ⋮ > Instalar app (ou Adicionar à tela inicial, conforme a versão).
+
+O histórico e os dados do treino ficam no armazenamento local do navegador. Antes de trocar de navegador/dispositivo, exporte um backup pelo próprio app.
